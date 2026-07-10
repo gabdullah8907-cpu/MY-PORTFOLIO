@@ -1,0 +1,26 @@
+
+section{
+    align-content: center;}
+body{
+    background-color : #4d78bd;
+    color : white;
+}.introparaheadings{
+    color : black;
+}
+#Portfolio{
+    text-align : center;
+    color : black;
+}
+#Portfolioowner{
+    text-align : center;
+}
+.boldlinksheadings{
+    color : black;
+}
+#imagedarkheading{
+    color : black;
+}
+.favouritedramas{
+    width : 560px;
+    height : 315px;
+}
