@@ -24,3 +24,9 @@ body{
     width : 560px;
     height : 315px;
 }
+.tables.editting{
+    text-align: center;
+}
+#button.color{
+    background-color: red;
+}
